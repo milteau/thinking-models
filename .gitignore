@@ -1,0 +1,19 @@
+# Claude Code
+.claude/
+
+# Editor
+.DS_Store
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Optional examples directory - uncomment if you want to add your own
+# examples/
